@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AIキッズラボ - 遊びながら学ぶAI教室</title>
+    <meta name="description" content="小学生〜中学生向けAI・プログラミング教室。ゲーム・ロボット・アートを通じて楽しく学び、未来のスキルを身につけよう！">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: '#F97316'
+                    }
+                }
+            }
+        }
+        window.BRAND_COLOR = '{{BRAND_COLOR}}';
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .text-shadow {
+                text-shadow: 0 4px 12px rgba(0,0,0,0.5), 0 2px 4px rgba(0,0,0,0.3);
+            }
+            .text-shadow-sm {
+                text-shadow: 0 2px 8px rgba(0,0,0,0.4);
+            }
+        }
+    </style>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="font-sans text-gray-800">
+    <!-- Hero Section -->
+    <section id="hero" class="relative min-h-screen flex items-center justify-center overflow-hidden">
+        <!-- Background Image -->
+        <div class="absolute inset-0 w-full h-full">
+            <img src="images/background.png" alt="Hero background" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-black bg-opacity-40"></div>
+        </div>
+        <!-- Content -->
+        <div class="relative z-10 text-center text-white max-w-5xl px-6 py-8">
+            <h1 class="text-5xl md:text-6xl font-extrabold mb-6 text-shadow leading-tight">遊びながら、未来をつくる。</h1>
+            <p class="text-xl md:text-2xl mb-8 text-shadow-sm leading-relaxed opacity-95">AIキッズラボは、小学生〜中学生がゲームやロボット、アートを通じてAIを楽しく学べる教室です。創造力と論理的思考を育てます。</p>
+            <a href="#cta" class="inline-block px-12 py-4 bg-brand text-white font-semibold text-lg rounded-full hover:-translate-y-1 hover:shadow-2xl transition-all duration-300">無料体験に申し込む</a>
+        </div>
+    </section>
+
+    <!-- Problem Section -->
+    <section id="problem" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-4xl md:text-5xl font-bold text-center mb-6 text-gray-900">こんなお悩み、ありませんか？</h2>
+            <p class="text-lg md:text-xl text-center text-gray-600 mb-8 max-w-3xl mx-auto">AI時代に備えて子供に何かさせたいけど、何から始めればいいか分からない。プログラミングは難しそう…。でも、楽しく学べる環境があれば、お子様は自然と夢中になれます。</p>
+            <img src="images/problem.png" alt="Problem illustration" class="w-full max-w-3xl mx-auto my-8 rounded-lg shadow-lg">
+            <ul class="max-w-2xl mx-auto space-y-4">
+                <li class="p-4 bg-white rounded-lg shadow-md border-l-4 border-brand">AI・プログラミングを学ばせたいけど、難しそうで何から始めればいいか分からない</li>
+<li class="p-4 bg-white rounded-lg shadow-md border-l-4 border-brand">学校の授業だけでは物足りない。もっと実践的なスキルを身につけてほしい</li>
+<li class="p-4 bg-white rounded-lg shadow-md border-l-4 border-brand">ゲームばかりしている。創造的な活動に興味を持ってほしい</li>
+<li class="p-4 bg-white rounded-lg shadow-md border-l-4 border-brand">将来の仕事に役立つスキルを、今のうちから楽しく学んでほしい</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Solution Section -->
+    <section id="solution" class="py-20 bg-gray-50">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-4xl md:text-5xl font-bold text-center mb-6 text-gray-900">AIキッズラボで解決！</h2>
+            <p class="text-lg md:text-xl text-center text-gray-600 mb-8 max-w-3xl mx-auto">遊びながらAIの基礎を学び、実際に作品を作る体験を通じて、論理的思考と創造力を育てます。少人数制で一人ひとりに合わせた丁寧な指導。オンラインでも教室でも受講できます。</p>
+            <img src="images/solution.png" alt="Solution overview" class="w-full max-w-3xl mx-auto my-8 rounded-lg shadow-lg">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-12">
+                <div class="p-8 bg-white rounded-xl shadow-lg hover:-translate-y-2 transition-transform duration-300">
+    <h3 class="text-2xl font-bold text-brand mb-4">遊びながら学ぶ</h3>
+    <p class="text-gray-700 leading-relaxed">ゲーム・ロボット・アートなど、子供が夢中になれるテーマでAIの仕組みを体験。楽しいから続けられます。</p>
+  </div>
+<div class="p-8 bg-white rounded-xl shadow-lg hover:-translate-y-2 transition-transform duration-300">
+    <h3 class="text-2xl font-bold text-brand mb-4">年齢別カリキュラム</h3>
+    <p class="text-gray-700 leading-relaxed">小学生は基礎から、中学生は応用まで。お子様のレベルに合わせた無理のないステップアップ。</p>
+  </div>
+<div class="p-8 bg-white rounded-xl shadow-lg hover:-translate-y-2 transition-transform duration-300">
+    <h3 class="text-2xl font-bold text-brand mb-4">少人数制（最大8名）</h3>
+    <p class="text-gray-700 leading-relaxed">一人ひとりの理解度に合わせて丁寧にサポート。質問しやすい環境で安心して学べます。</p>
+  </div>
+<div class="p-8 bg-white rounded-xl shadow-lg hover:-translate-y-2 transition-transform duration-300">
+    <h3 class="text-2xl font-bold text-brand mb-4">作品発表会</h3>
+    <p class="text-gray-700 leading-relaxed">3ヶ月ごとに保護者向け成果発表会を開催。お子様の成長を実感できます。</p>
+  </div>
+<div class="p-8 bg-white rounded-xl shadow-lg hover:-translate-y-2 transition-transform duration-300">
+    <h3 class="text-2xl font-bold text-brand mb-4">教室 or オンライン</h3>
+    <p class="text-gray-700 leading-relaxed">通学スタイルとオンライン受講が選べます。ライフスタイルに合わせて無理なく続けられます。</p>
+  </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section id="benefits" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-4xl md:text-5xl font-bold text-center mb-6 text-gray-900">お子様の未来が変わる</h2>
+            <p class="text-lg md:text-xl text-center text-gray-600 mb-8 max-w-3xl mx-auto">AIキッズラボで学ぶことで、お子様にこんな変化が生まれます。</p>
+            <img src="images/benefits.png" alt="Benefits visualization" class="w-full max-w-3xl mx-auto my-8 rounded-lg shadow-lg">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mt-12">
+                <div class="p-8 bg-white rounded-xl shadow-lg hover:-translate-y-2 transition-transform duration-300">
+    <h3 class="text-2xl font-bold text-brand mb-4">論理的思考力・創造力が育つ</h3>
+    <p class="text-gray-700 leading-relaxed">AIやプログラミングを通じて「考える力」「作る力」が自然と身につきます。学校の勉強にも良い影響が。</p>
+  </div>
+<div class="p-8 bg-white rounded-xl shadow-lg hover:-translate-y-2 transition-transform duration-300">
+    <h3 class="text-2xl font-bold text-brand mb-4">未来の仕事に役立つスキル</h3>
+    <p class="text-gray-700 leading-relaxed">AI・データサイエンス・プログラミングは、これからの時代に必須のスキル。早いうちから楽しく学べば、将来の選択肢が広がります。</p>
+  </div>
+<div class="p-8 bg-white rounded-xl shadow-lg hover:-translate-y-2 transition-transform duration-300">
+    <h3 class="text-2xl font-bold text-brand mb-4">自主的に学ぶ姿勢</h3>
+    <p class="text-gray-700 leading-relaxed">「やらされる勉強」ではなく、「やりたい学び」に変わります。好奇心を持って自ら探求する力が育ちます。</p>
+  </div>
+<div class="p-8 bg-white rounded-xl shadow-lg hover:-translate-y-2 transition-transform duration-300">
+    <h3 class="text-2xl font-bold text-brand mb-4">同じ興味を持つ仲間との交流</h3>
+    <p class="text-gray-700 leading-relaxed">AI・プログラミングが好きな仲間と一緒に学び、刺激し合える環境。友達と一緒だから、もっと楽しい。</p>
+  </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cases Section -->
+    <section id="cases" class="py-20 bg-gray-50">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-4xl md:text-5xl font-bold text-center mb-6 text-gray-900">受講生の声・作品例</h2>
+            <p class="text-lg md:text-xl text-center text-gray-600 mb-8 max-w-3xl mx-auto">AIキッズラボで学んだ子供たちの成長をご覧ください。</p>
+            <img src="images/cases.png" alt="Case studies" class="w-full max-w-3xl mx-auto my-8 rounded-lg shadow-lg">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-12">
+                <div class="p-8 bg-white rounded-xl shadow-lg">
+    <h3 class="text-xl font-bold text-brand mb-3">小学5年生 Aさん（AIアート入門コース）</h3>
+    <p class="text-gray-700 leading-relaxed">「自分でデザインした絵がAIで動き出したときは感動しました！友達にも自慢できる作品ができて嬉しいです」</p>
+  </div>
+<div class="p-8 bg-white rounded-xl shadow-lg">
+    <h3 class="text-xl font-bold text-brand mb-3">中学2年生 Bくん（ゲームAIコース）</h3>
+    <p class="text-gray-700 leading-relaxed">「ゲームをするだけじゃなくて作る側になれた。将来はゲームクリエイターになりたいです」</p>
+  </div>
+<div class="p-8 bg-white rounded-xl shadow-lg">
+    <h3 class="text-xl font-bold text-brand mb-3">保護者 Cさん（小学4年生の保護者）</h3>
+    <p class="text-gray-700 leading-relaxed">「最初は難しそうと心配でしたが、先生が優しく教えてくれるので楽しく通っています。家でも自主的にプログラミングするようになりました」</p>
+  </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Details Section -->
+    <section id="details" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-4xl md:text-5xl font-bold text-center mb-6 text-gray-900">コース・料金</h2>
+            <p class="text-lg md:text-xl text-center text-gray-600 mb-8 max-w-3xl mx-auto">年齢とレベルに合わせたコースをご用意しています。</p>
+            <img src="images/details.png" alt="Service details" class="w-full max-w-3xl mx-auto my-8 rounded-lg shadow-lg">
+            <div class="max-w-3xl mx-auto mt-8 bg-white p-8 rounded-lg shadow-lg details-content">
+                <div class='grid grid-cols-1 md:grid-cols-2 gap-6'><div class='p-6 bg-white rounded-lg shadow-md'><h3 class='text-xl font-bold text-brand mb-3'>小学生コース（3〜6年生）</h3><ul class='space-y-2 text-gray-700'><li>• <strong>AIアート入門:</strong> 画像生成AIで絵を描こう</li><li>• <strong>チャットボット作り:</strong> 自分だけのAI友達</li><li>• <strong>ロボット制御:</strong> センサーとAIでロボットを動かす</li><li>• 月4回（週1回90分）</li><li>• 月額: 12,000円（税込）</li></ul></div><div class='p-6 bg-white rounded-lg shadow-md'><h3 class='text-xl font-bold text-brand mb-3'>中学生コース</h3><ul class='space-y-2 text-gray-700'><li>• <strong>ゲームAI:</strong> AIキャラクターをプログラミング</li><li>• <strong>データ分析入門:</strong> AIで身の回りのデータを分析</li><li>• <strong>AI応用プロジェクト:</strong> オリジナル作品を作る</li><li>• 月4回（週1回120分）</li><li>• 月額: 15,000円（税込）</li></ul></div></div><div class='mt-6 p-6 bg-orange-50 rounded-lg'><h3 class='text-lg font-bold text-brand mb-2'>初回特典</h3><p class='text-gray-700'>• 無料体験レッスン（60分）<br>• 入会金50%OFF（通常10,000円 → 5,000円）</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="py-20 bg-gray-50">
+        <div class="max-w-4xl mx-auto px-6">
+            <h2 class="text-4xl md:text-5xl font-bold text-center mb-12 text-gray-900">よくある質問</h2>
+            <img src="images/faq.png" alt="FAQ" class="w-full max-w-3xl mx-auto mb-8 rounded-lg shadow-lg">
+            <div class="space-y-4">
+                <div class="p-6 bg-white rounded-lg shadow-md mb-4">
+    <h3 class="text-lg font-bold text-brand mb-2">パソコンが初めてでも大丈夫ですか？</h3>
+    <p class="text-gray-700 leading-relaxed">はい、大丈夫です。マウス操作から丁寧に教えますので、パソコン未経験のお子様でも安心してご参加いただけます。</p>
+  </div>
+<div class="p-6 bg-white rounded-lg shadow-md mb-4">
+    <h3 class="text-lg font-bold text-brand mb-2">オンライン受講に必要なものは？</h3>
+    <p class="text-gray-700 leading-relaxed">パソコン（Windows/Mac）、インターネット環境、Webカメラ・マイクがあれば受講可能です。タブレットでも一部コースは受講できます。</p>
+  </div>
+<div class="p-6 bg-white rounded-lg shadow-md mb-4">
+    <h3 class="text-lg font-bold text-brand mb-2">途中でコースを変更できますか？</h3>
+    <p class="text-gray-700 leading-relaxed">はい、できます。お子様の興味や理解度に合わせて、柔軟にコース変更可能です。講師にご相談ください。</p>
+  </div>
+<div class="p-6 bg-white rounded-lg shadow-md mb-4">
+    <h3 class="text-lg font-bold text-brand mb-2">保護者の同席は必要ですか？</h3>
+    <p class="text-gray-700 leading-relaxed">小学生の場合、初回は同席をお願いしていますが、慣れてきたらお子様だけでも大丈夫です。オンラインの場合は見守りをお願いします。</p>
+  </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="cta" class="py-20 bg-gray-50 text-center">
+        <div class="max-w-4xl mx-auto px-6">
+            <h2 class="text-4xl md:text-5xl font-bold mb-6 text-gray-900">まずは無料体験から！</h2>
+            <p class="text-lg md:text-xl text-gray-600 mb-8">AIキッズラボの楽しさを、まずは60分の無料体験レッスンで体感してください。お気軽にお申し込みください。</p>
+            <img src="images/cta.png" alt="Call to action" class="w-full max-w-3xl mx-auto my-8 rounded-lg shadow-lg">
+            <a href="#contact" class="inline-block px-16 py-5 bg-brand text-white font-bold text-xl rounded-full hover:-translate-y-1 hover:shadow-2xl transition-all duration-300">無料体験に申し込む</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-8 text-center">
+        <div class="max-w-6xl mx-auto px-6">
+            <p>© 2026 AIキッズラボ. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

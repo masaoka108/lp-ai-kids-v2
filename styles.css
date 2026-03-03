@@ -1,0 +1,24 @@
+/* Minimal custom styles for Tailwind-based LP */
+
+/* Canvas is already handled by Tailwind classes in HTML */
+
+/* Custom HTML content styles (for DETAILS_CONTENT) */
+.details-content h3 {
+    @apply text-2xl font-bold text-brand mb-4 mt-6;
+}
+
+.details-content ul {
+    @apply list-disc list-inside space-y-2 mb-6;
+}
+
+.details-content li {
+    @apply text-gray-700;
+}
+
+.details-content strong {
+    @apply font-semibold text-gray-900;
+}
+
+.details-content ol {
+    @apply list-decimal list-inside space-y-2 mb-6;
+}
